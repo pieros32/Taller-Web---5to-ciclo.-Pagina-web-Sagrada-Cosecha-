@@ -1,0 +1,397 @@
+/* =========================
+   GENERAL
+========================= */
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #fbf9e3;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: #F4E1C1;
+}
+
+.logo img {
+    width: 80px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+
+/* =========================
+   PANEL PRINCIPAL
+========================= */
+
+.principal {
+    display: flex; /* 👈 IMPORTANTE para index */
+    justify-content: space-between;
+    align-items: center; /* 👈 ALINEA TEXTO Y VIDEO */
+    background: #3d2314;
+    color: white;
+    padding: 80px 5%;
+}
+
+.principal-contenido {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* TEXTO */
+.texto {
+    flex: 1;
+}
+
+.texto h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.texto p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* IMAGEN / VIDEO CONTENEDOR */
+.imagen {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* IMAGEN (CONÓCENOS) */
+.imagen img {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    border-radius: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* VIDEO (INDEX) */
+.imagen video {
+    width: 320px;
+    border-radius: 15px;
+    margin-right: 40px;
+    display: block;
+
+    transform: translateY(-10px); /* 👈 AJUSTE FINO */
+}
+
+
+/* =========================
+   BOTÓN
+========================= */
+
+.boton {
+    background: white;
+    color: #5A0F1A;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* =========================
+   PRODUCTOS (SLIDER)
+========================= */
+
+.productos {
+    background: white;
+    text-align: center;
+    padding: 60px 0;
+}
+
+.productos h2 {
+    color: #5A0F1A;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.slider {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slides {
+    position: relative;
+    width: 100%;
+    height: 300px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slide {
+    position: absolute;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.slide.activo {
+    opacity: 1;
+    position: relative;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    background: #5A0F1A;
+    color: white;
+    border: none;
+
+    padding: 12px;
+    font-size: 18px;
+    cursor: pointer;
+
+    border-radius: 50%;
+    z-index: 10;
+}
+
+.prev { left: -10px; }
+.next { right: -10px; }
+
+.prev:hover, .next:hover {
+    background: #8B0000;
+}
+
+
+/* =========================
+   PANEL VENTAS (TABLA)
+========================= */
+
+.ventas {
+    background: #F4E1C1;
+    padding: 100px 5%;
+}
+
+.ventas-contenido {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.titulo-ventas {
+    color: #5A0F1A;
+    font-size: 34px;
+    margin-bottom: 40px;
+}
+
+.tabla-ventas {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border: 2px solid #5A0F1A;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.tabla-ventas thead {
+    background: #5A0F1A;
+    color: white;
+}
+
+.tabla-ventas th,
+.tabla-ventas td {
+    border: 1px solid #ccc;
+    padding: 14px;
+    text-align: center;
+}
+
+.tabla-ventas tbody tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.tabla-ventas tbody tr:hover {
+    background: #ffe8cc;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background: #1E0F08;
+    color: white;
+    padding: 40px;
+}
+
+.footer-contenido {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.footer-col {
+    max-width: 250px;
+}
+
+.footer-col img {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+.footer-col h3 {
+    margin-bottom: 10px;
+}
+
+.footer-col p {
+    margin: 5px 0;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-copy {
+    margin-top: 20px;
+    border-top: 1px solid #ffffff44;
+    padding-top: 10px;
+    text-align: center;
+}
+
+
+/* =========================
+   FORMULARIO
+========================= */
+
+.formulario-page {
+    background: #3d2314;
+}
+
+.formulario-page header {
+    background: #F4E1C1;
+}
+
+.formulario {
+    background: white;
+    padding: 30px;
+    max-width: 400px;
+    margin: 50px auto;
+    border-radius: 10px;
+}
+
+.formulario h2 {
+    text-align: center;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.formulario textarea {
+    height: 100px;
+}
+
+.formulario input[type="submit"] {
+    background: #D84315;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.formulario input[type="submit"]:hover {
+    background: #bf360c;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .principal {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .principal-contenido {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .texto {
+        max-width: 100%;
+    }
+
+    .imagen {
+        justify-content: center;
+    }
+
+    .imagen img {
+        max-width: 80%;
+    }
+
+    .imagen video {
+        width: 80%;
+        margin-right: 0;
+        margin-top: 20px;
+        transform: none;
+    }
+
+    .footer-contenido {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .formulario {
+        margin: 20px;
+    }
+}

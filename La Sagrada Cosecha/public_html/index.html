@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>La Sagrada Cosecha SV</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="CSS/estilo.css">
+</head>
+
+<body>
+
+<!-- MENÚ -->
+<header>
+    <div class="logo">
+        <a href="index.html">
+            <img src="IMG/logo.png" alt="Logo">
+        </a>
+    </div>
+
+    <nav>
+        <a href="#">Productos</a>
+        <a href="conocenos.html">Conócenos</a>
+        <a href="#">Tiendas</a>
+        <a href="#">Recetas</a>
+        <a href="#">Redes</a>
+    </nav>
+</header>
+
+<!-- SECCIÓN PRINCIPAL -->
+<section class="principal">
+
+    <div class="texto">
+        <h1>La Sagrada Cosecha SV</h1>
+        <p>"El Auténtico Sabor Peruano".</p>
+        <a href="#" class="boton">Más información →</a>
+    </div>
+
+    <div class="imagen">
+        <a href="https://www.instagram.com/lasagradacosechasv/" target="_blank">
+            <video autoplay muted loop>
+                <source src="IMG/Producto.mp4" type="video/mp4">
+            </video>
+        </a>
+    </div>
+
+</section>
+
+<!-- PRODUCTOS -->
+<section class="productos">
+
+    <h2>Productos</h2>
+
+    <div class="slider">
+
+        <button class="prev" onclick="cambiarSlide(-1)">❮</button>
+
+        <div class="slides">
+            <img src="IMG/producto1.png" class="slide activo">
+            <img src="IMG/producto2.png" class="slide">
+            <img src="IMG/producto3.png" class="slide">
+            <img src="IMG/producto4.png" class="slide">
+            <img src="IMG/producto5.png" class="slide">
+        </div>
+
+        <button class="next" onclick="cambiarSlide(1)">❯</button>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-contenido">
+
+        <div class="footer-col">
+            <img src="IMG/logo.png">
+            <p>Lunes - Viernes</p>
+            <p>9:00 am - 9:00 pm</p>
+            <p>+51 999-999-999</p>
+        </div>
+
+       <!-- PRODUCTOS -->
+        <div class="footer-col">
+            <h3>Productos</h3>
+            <p>BBQ Clasica</p>
+            <p>BBQ Ahumada</p>
+            <p>BBQ Picante</p>
+            <p>Salsa Madre</p>
+        </div>
+
+        <!-- SOBRE -->
+        <div class="footer-col">
+            <h3>Sobre Nosotros</h3>
+            <p>Recetas</p>
+            <p><a href="conocenos.html">Conócenos</a></p>
+            <p>Contactos</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Comunidad</h3>
+
+            <p><a href="formulario.html">Formulario</a></p>
+
+            <p><a href="https://www.instagram.com/lasagradacosechasv/" target="_blank">Instagram</a></p>
+            <p><a href="https://www.tiktok.com/@lasagradacosechas" target="_blank">TikTok</a></p>
+            <p><a href="https://wa.me/51999999999" target="_blank">WhatsApp</a></p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-copy">
+        <p>© La Sagrada Cosecha SV</p>
+    </div>
+
+</footer>
+
+<!-- JS -->
+<script>
+let index = 0;
+const slides = document.querySelectorAll(".slide");
+
+function mostrarSlide(i) {
+    slides.forEach(s => s.classList.remove("activo"));
+    slides[i].classList.add("activo");
+}
+
+function cambiarSlide(direccion) {
+    index += direccion;
+
+    if (index < 0) index = slides.length - 1;
+    if (index >= slides.length) index = 0;
+
+    mostrarSlide(index);
+}
+
+setInterval(() => {
+    cambiarSlide(1);
+}, 4000);
+
+mostrarSlide(index);
+</script>
+
+</body>
+</html>
